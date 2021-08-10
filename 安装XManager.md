@@ -8,7 +8,7 @@
 安装Cron
 
 ```
-
+### 安装
 ```
 通过SSH登录到服务器后访问站点路径如：
 cd /home/xxxx/xxx
@@ -40,5 +40,32 @@ location / {
 重启一下 nginx
 service nginx restart
 systemctl restart nginx
+
+```
+
+### Cronjob
+```
+crontab -e ，添加以下四段
+0 */1 * * * php /home/xxxx/xxxx/cronjob backup
+0 */1 * * * php /home/xxxx/xxxx/cronjob rate
+*/1 * * * * php /home/xxxx/xxxx/cronjob checkjob
+59 23 * * * php /home/xxxx/xxxx/cronjob dailyjob
+
+```
+### 其他命令
+```
+创建管理员
+php cronjob createAdmin
+
+下线应用
+php cronjob downloadApps
+
+设置 Telegram
+php cronjob setTelegram
+
+管理后端,系统设置->通知设置->通知方式->Telegram信息
+群组会话ID TG Chat ID TG 机器人bot发 /ping 获得ID
+群组 TG Group ID: 在TG群组添加bot然后 /ping 获得ID
+TG密钥 BotFather获得密钥(token)
 
 ```
