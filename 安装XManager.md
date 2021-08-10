@@ -1,11 +1,44 @@
 ### 要求
 ```
-------------------
 安装Ioncube Loader 
 系统CentOS 7x64 / Ubuntu 18.04+
 安装Ngnix Server
 安装PHP 7.4
 安装Database(mysql or mariab)
 安装Cron
+
+```
+
+```
+通过SSH登录到服务器后访问站点路径如：
+cd /home/xxxx/xxx
+
+执行命令从 Github 克隆到当前目录。
+git clone https://github.com/xcode75/XManager.git tmp -b master && mv tmp/.git . && rm -rf tmp && git reset --hard
+
+composer安装
+php composer.phar install
+
+导入 sql 目录下的 sql/XManager.sql
+
+设置网站目录权限为 777 
+chmod -R 777 /home/xxxx/xxx
+
+将网站目录下的 smarty_internal_resource_file.php 文件复制到 /vendor/smarty/smarty/libs/sysplugins 目录下
+cp smarty_internal_resource_file.php /home/xxxx/xxx/vendor/smarty/smarty/libs/sysplugins
+
+编辑 XManager 的配置 config/config.php，填入数据库信息。
+
+打开nginx Configroot那一行改为
+root /home/xxxx/xxx/public;
+
+编辑添加的站点下面这一段到
+location / {
+    try_files $uri $uri/ /index.php$is_args$args;
+}
+
+重启一下 nginx
+service nginx restart
+systemctl restart nginx
 
 ```
