@@ -19,6 +19,8 @@ git clone https://github.com/xcode75/XManager.git tmp -b master && mv tmp/.git .
 composer安装
 php composer.phar install
 
+unzip /home/xxxx/xxx/storage/ip2locips.zip
+
 导入 sql 目录下的 sql/XManager.sql
 
 设置网站目录权限为 777 
