@@ -66,7 +66,7 @@ Nodes:
       ListenIP: 0.0.0.0 
       SendIP: 0.0.0.0 
       UpdatePeriodic: 60 
-      EnableDNS: true
+      EnableDNS: false
       DNSType: AsIs # AsIs, UseIP, UseIPv4, UseIPv6, DNS strategy
       EnableProxyProtocol: false # Only works for WebSocket and TCP
       EnableFallback: false # Only support for Trojan and Vless
