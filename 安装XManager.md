@@ -52,7 +52,8 @@ crontab -e ，添加以下四段
 0 */1 * * * php /home/xxxx/xxxx/cronjob rate
 */1 * * * * php /home/xxxx/xxxx/cronjob checkjob
 59 23 * * * php /home/xxxx/xxxx/cronjob dailyjob
-
+*/10 * * * *php /home/xxxx/xxxx/cronjob update 10分钟检查和自动更新
+*/10 * * * *php /home/xxxx/xxxx/cronjob checkversion 10分钟检查新版本,需要开TG能收到更新通知
 ```
 ### 其他命令
 ```
