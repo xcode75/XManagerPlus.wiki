@@ -55,6 +55,8 @@ Log:
   AccessPath: #/etc/Xray/access.Log
   ErrorPath: #/etc/Xray/error.log
 DnsConfigPath: /etc/Xray/dns.json # Path to dns config
+RouteConfigPath: # /etc/Xray/route.json 
+OutboundConfigPath: # /etc/Xray/custom_outbound.json 
 ConnetionConfig:
   Handshake: 4 # Handshake time limit, Second
   ConnIdle: 3 # Connection idle time limit, Second
@@ -77,6 +79,8 @@ Nodes:
       UpdatePeriodic: 60 
       EnableDNS: false
       DNSType: AsIs # AsIs, UseIP, UseIPv4, UseIPv6, DNS strategy
+      DisableUploadTraffic: false      
+      DisableGetRule: false  
       EnableProxyProtocol: false # Only works for WebSocket and TCP
       EnableFallback: false # Only support for Trojan and Vless
       FallBackConfigs:  # Support multiple fallbacks
