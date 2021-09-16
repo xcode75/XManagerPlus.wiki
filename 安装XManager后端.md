@@ -6,29 +6,6 @@ bash <(curl -Ls https://raw.githubusercontent.com/xcode75/Xray/master/install.sh
 
 ```
 
-```
-
-Docker安装-CENTOS 7
--------------------------------
-cd /root && \
-rm -rf install.sh && \
-yum -y install epel-release wget bash zip unzip update && \
-wget https://raw.githubusercontent.com/xcode75/XManager/backend/install.sh -O /root/install.sh && \
-chmod +x  install.sh && \
-bash install.sh
-```
-
-
-```
-Docker安装-UBUNTU 18/20
--------------------------------
-cd /root && \
-rm -rf install.sh && \
-apt install wget bash zip unzip && \
-wget https://raw.githubusercontent.com/xcode75/XManager/backend/install.sh -O /root/install.sh && \
-chmod +x  install.sh && \
-bash install.sh
-```
 
 申请ssl证书文件
 
@@ -99,24 +76,5 @@ Nodes:
         DNSEnv: # DNS ENV option used by DNS provider
           CLOUDFLARE_EMAIL: 
           CLOUDFLARE_API_KEY: 
-
-```
-
-### Docker Compose 文件
-
-docker-compose.yml
-
-```
-version: '3'
-services: 
-  UK: 
-    image: frainzy1477/xray:latest
-    volumes:
-      - ./config.yml:/etc/Xray/config.yml
-      - ./dns.json:/etc/Xray/dns.json
-      - ./uk.xxx.com.crt:/etc/Xray/uk.xxx.com.crt
-      - ./uk.xxx.com.key:/etc/Xray/uk.xxx.com.key
-    restart: always
-    network_mode: host
 
 ```
