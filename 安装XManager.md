@@ -52,7 +52,8 @@ crontab -e ，添加以下四段
 0 */1 * * * php /home/xxxx/xxxx/cronjob rate
 */1 * * * * php /home/xxxx/xxxx/cronjob checkjob
 59 23 * * * php /home/xxxx/xxxx/cronjob dailyjob
-*/10 * * * *php /home/xxxx/xxxx/cronjob autocheck 10分钟检查更新
+*/10 * * * *php /home/xxxx/xxxx/cronjob autocheck 
+*/5 * * * *php /home/xxxx/xxxx/cronjob onlineip
 ```
 ### 其他命令
 ```
