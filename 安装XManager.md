@@ -53,7 +53,7 @@ crontab -e ，添加以下四段
 */1 * * * * php /home/xxxx/xxxx/cronjob checkjob
 59 23 * * * php /home/xxxx/xxxx/cronjob dailyjob
 */10 * * * *php /home/xxxx/xxxx/cronjob autocheck 
-*/5 * * * *php /home/xxxx/xxxx/cronjob onlineip
+
 ```
 ### 其他命令
 ```
