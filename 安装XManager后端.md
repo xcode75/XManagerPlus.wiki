@@ -16,7 +16,16 @@ bash <(curl -Ls https://raw.githubusercontent.com/xcode75/XManager/dockerfiles/i
 
 ```
 
-申请ssl证书文件
+
+```
+Xray start      - Start/启动 Xray"
+Xray stop       - Stop/停止 Xray"
+Xray restart    - Restart/重启 Xray"
+Xray log        - Log/日志 Xray "
+Xray update     - Update/更新 Xray"
+```
+
+申请acme ssl 证书文件
 
 ```
 
