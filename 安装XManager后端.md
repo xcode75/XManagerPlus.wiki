@@ -14,10 +14,7 @@ Docker脚本安装
 
 bash <(curl -Ls https://raw.githubusercontent.com/xcode75/XManager/dockerfiles/install.sh)
 
-```
 
-
-```
 Xray start      - Start/启动 Xray"
 Xray stop       - Stop/停止 Xray"
 Xray restart    - Restart/重启 Xray"
