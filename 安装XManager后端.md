@@ -23,36 +23,37 @@ config.yml
 
 ```
 Log:
-  Level: none 
+  Level: info
   AccessPath: #/etc/Xray/access.Log
   ErrorPath: #/etc/Xray/error.log
-DnsConfigPath: /etc/Xray/dns.json # Path to dns config
+DnsConfigPath:  /etc/Xray/dns.json 
 RouteConfigPath: # /etc/Xray/route.json 
-OutboundConfigPath: # /etc/Xray/custom_outbound.json 
+OutboundConfigPath: # /etc/Xray/outbound.json 
 ConnetionConfig:
   Handshake: 4 # Handshake time limit, Second
-  ConnIdle: 30 # Connection idle time limit, Second
+  ConnIdle: 300 # Connection idle time limit, Second
   UplinkOnly: 0 # Time limit when the connection downstream is closed, Second
   DownlinkOnly: 0 # Time limit when the connection is closed after the uplink is closed, Second
   BufferSize: 64 # The internal cache size of each connection, kB 
 Nodes:
+
   -
     ApiConfig:
-      ApiHost: "https://xxx"
-      ApiKey: "123456"
-      NodeID: 2
-      Timeout: 30 
-      SpeedLimit: 0 
-      DeviceLimit: 0 
-      RuleListPath: #/etc/Xray/rulelist 
+      ApiHost: "https://www.xx.com"
+      ApiKey: "123"
+      NodeID: 2 
+      Timeout: 30  
+      SpeedLimit: 0 # Local settings will replace remote settings, 0 means disable
+      DeviceLimit: 0 # Local settings will replace remote settings, 0 means disable
+      RuleListPath: #/etc/Xray/rulelist #Path to local rulelist file
     ControllerConfig:
-      ListenIP: 0.0.0.0 
-      SendIP: 0.0.0.0 
-      UpdatePeriodic: 60 
-      EnableDNS: false
-      DNSType: AsIs # AsIs, UseIP, UseIPv4, UseIPv6, DNS strategy
+      ListenIP: 0.0.0.0 # IP address you want to listen
+      SendIP: 0.0.0.0 # IP address you want to send pacakage
+      UpdatePeriodic: 60 # Time to update the nodeinfo, how many sec.
+      EnableDNS: true # Use custom DNS config, Please ensure that you set the dns.json well
       DisableUploadTraffic: false      
-      DisableGetRule: false  
+      DisableGetRule: false      
+      DNSType: AsIs # AsIs, UseIP, UseIPv4, UseIPv6, DNS strategy
       EnableProxyProtocol: false # Only works for WebSocket and TCP
       EnableFallback: false # Only support for Trojan and Vless
       FallBackConfigs:  # Support multiple fallbacks
@@ -62,14 +63,10 @@ Nodes:
           Dest: 80 # Required, Destination of fallback, check https://xtls.github.io/config/fallback/ for details.
           ProxyProtocolVer: 0 # Send PROXY protocol version, 0 for dsable
       CertConfig:
-        CertMode: file # file, dns, http, none
-        CertDomain: "uk.xxx.com" # Domain to cert	
-        CertFile: /etc/Xray/uk.xxx.com.crt
-        KeyFile: /etc/Xray/uk.xxx.com.key
-        Provider: cloudflare #Get the full DNS cert provider support list here: https://go-acme.github.io/lego/dns/
-        Email: 
-        DNSEnv: # DNS ENV option used by DNS provider
-          CLOUDFLARE_EMAIL: 
-          CLOUDFLARE_API_KEY: 
+        CertMode: file # Option about how to get certificate: none, file, http, dns. Choose "none" will forcedly disable the tls config.
+        CertDomain: "uk1.xx.com" # Domain to cert
+        CertFile: /etc/Xray/uk1.xx.com.crt
+        KeyFile: /etc/Xray/uk1.xx.com.key
+
 
 ```
