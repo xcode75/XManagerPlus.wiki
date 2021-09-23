@@ -1,11 +1,20 @@
 ```
-使用一键脚本安装
+一键脚本安装
 配置文件路径：/etc/Xray 配置文件详见：配置文件说明
 
 bash <(curl -Ls https://raw.githubusercontent.com/xcode75/Xray/master/install.sh)
 
 ```
 
+```
+
+Docker脚本安装
+
+配置文件路径：/etc/Xray 配置文件详见：配置文件说明
+
+bash <(curl -Ls https://raw.githubusercontent.com/xcode75/XManager/dockerfiles/install.sh)
+
+```
 
 申请ssl证书文件
 
