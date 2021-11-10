@@ -6,21 +6,6 @@ bash <(curl -Ls https://raw.githubusercontent.com/xcode75/Xray/master/install.sh
 
 ```
 
-```
-
-Docker脚本安装
-
-配置文件路径：/etc/Xray 配置文件详见：配置文件说明
-
-bash <(curl -Ls https://raw.githubusercontent.com/xcode75/XManager/dockerfiles/install.sh)
-
-
-Xray start      - Start/启动 Xray"
-Xray stop       - Stop/停止 Xray"
-Xray restart    - Restart/重启 Xray"
-Xray log        - Log/日志 Xray "
-Xray update     - Update/更新 Xray"
-```
 
 申请acme ssl 证书文件
 
