@@ -31,8 +31,9 @@ cp smarty_internal_resource_file.php /home/xxxx/xxx/vendor/smarty/smarty/libs/sy
 
 编辑 XManager 的配置 config/config.php，填入数据库信息。
 
-
+===============================
 -   NGINX
+
 打开nginx Configroot那一行改为
 root /home/xxxx/xxx/public;
 编辑添加的站点下面这一段到
@@ -44,7 +45,7 @@ location / {
 service nginx restart
 systemctl restart nginx
 
-
+================================
  - APACHE
 
 ## .htaccess
@@ -54,14 +55,14 @@ RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^ index.php [QSA,L]
 
 ## /etc/apache2/apache2.conf 
-<Directory /var/www/>
+<Directory /var/www/public>
     Options Indexes FollowSymLinks
     AllowOverride All
     Require all granted
 </Directory>
 
 sudo service apache2 restart
-
+===============================
 
 
 ```
