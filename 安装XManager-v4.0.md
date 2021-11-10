@@ -3,7 +3,7 @@
 安装Ioncube Loader 
 系统CentOS 7x64 / Ubuntu 18.04+
 安装Ngnix Server
-安装PHP 7.4
+安装PHP 7.4 || 8.0
 安装Database(mysql or mariab)
 安装Cron
 
@@ -14,14 +14,14 @@
 cd /home/xxxx/xxx
 
 执行命令从 Github 克隆到当前目录。
-git clone https://github.com/xcode75/XManager.git tmp -b master && mv tmp/.git . && rm -rf tmp && git reset --hard
+git clone https://github.com/xcode75/XManager.git tmp -b v4 && mv tmp/.git . && rm -rf tmp && git reset --hard
 
 composer安装
 php composer.phar install
 
-unzip /home/xxxx/xxx/storage/ip2locips.zip
+unzip /home/xxxx/xxx/storage/geodata/ip2locips.zip
 
-导入 sql 目录下的 sql/XManager.sql
+导入 sql 目录下的 sql/xmanager.sql
 
 设置网站目录权限为 777 
 chmod -R 777 /home/xxxx/xxx
@@ -31,9 +31,10 @@ cp smarty_internal_resource_file.php /home/xxxx/xxx/vendor/smarty/smarty/libs/sy
 
 编辑 XManager 的配置 config/config.php，填入数据库信息。
 
+
+-   NGINX
 打开nginx Configroot那一行改为
 root /home/xxxx/xxx/public;
-
 编辑添加的站点下面这一段到
 location / {
     try_files $uri $uri/ /index.php$is_args$args;
@@ -43,28 +44,48 @@ location / {
 service nginx restart
 systemctl restart nginx
 
+
+ - APACHE
+
+## .htaccess
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
+
+## /etc/apache2/apache2.conf 
+<Directory /var/www/>
+    Options Indexes FollowSymLinks
+    AllowOverride All
+    Require all granted
+</Directory>
+
+sudo service apache2 restart
+
+
+
 ```
 
 ### Cronjob
 ```
 crontab -e ，添加以下四段
-0 */1 * * * php /home/xxxx/xxxx/cronjob backup
-0 */1 * * * php /home/xxxx/xxxx/cronjob rate
-*/1 * * * * php /home/xxxx/xxxx/cronjob checkjob
-59 23 * * * php /home/xxxx/xxxx/cronjob dailyjob
-*/10 * * * *php /home/xxxx/xxxx/cronjob autocheck 
+0 */1 * * * php /home/xxxx/xxxx/xmanager backup
+0 */1 * * * php /home/xxxx/xxxx/xmanager rate
+*/1 * * * * php /home/xxxx/xxxx/xmanager checkjob
+59 23 * * * php /home/xxxx/xxxx/xmanager dailyjob
+*/10 * * * *php /home/xxxx/xxxx/xmanager autocheck 
 
 ```
 ### 其他命令
 ```
 创建管理员
-php cronjob createAdmin
+php xmanager createAdmin
 
 下线应用
-php cronjob downloadApps
+php xmanager downloadApps
 
 设置 Telegram
-php cronjob setTelegram
+php xmanager setTelegram
 
 管理后端,系统设置->通知设置->通知方式->Telegram信息
 群组会话ID TG Chat ID TG 机器人bot发 /ping 获得ID
