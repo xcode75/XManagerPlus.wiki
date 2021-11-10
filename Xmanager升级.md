@@ -5,6 +5,6 @@
 cd /home/xxxx/xxx
 
 升级命令
-php cronjob update
+php xmanager update
 
 ```
