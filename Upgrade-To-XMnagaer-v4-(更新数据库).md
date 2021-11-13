@@ -1,4 +1,7 @@
 ```
+Download and Extract  https://github.com/xcode75/XManager/raw/upgrade/Upgrade.zip
+
+
 1. Manually Backup Database
 
 2. Open UPGRADE_1.sql and edit `manager` , replace  with your database name eg.`xpanel` and save file
@@ -21,6 +24,8 @@
 
 
 ```
+下载并解压 https://github.com/xcode75/XManager/raw/upgrade/Upgrade.zip
+
 1.手动备份数据库
 
 2.打开UPGRADE_1.sql并编辑 `manager`，换用你的数据库名替 比如 `xpanel` 并保存文件
