@@ -47,7 +47,7 @@ Download and Extract  https://github.com/xcode75/XManager/raw/upgrade/Upgrade.zi
 ```
 
 ```
-NB:
+NB: 更新数据库并安装 XManager v4后, 运行命令: php xmanager upgrade_user_autoreset  这会更新 数据库中的用户表列reset_count 对于已经购买了重置套餐的用户
 
 After updating database you can export as sql file and use with XManager v4. Remember to update Xray backend for all servers to v0.7.2.1
 更新数据库后，您可以导出为sql文件并与XManager v4一起使用。记得将所有服务器的Xray后端更新到 v0.7.2.1
