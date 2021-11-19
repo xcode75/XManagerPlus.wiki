@@ -74,7 +74,7 @@ crontab -e ，添加以下四段
 0 */1 * * * php /home/xxxx/xxxx/xmanager rate
 */1 * * * * php /home/xxxx/xxxx/xmanager checkjob
 59 23 * * * php /home/xxxx/xxxx/xmanager dailyjob
-*/10 * * * *php /home/xxxx/xxxx/xmanager versioncheck
+*/10 * * * * php /home/xxxx/xxxx/xmanager versioncheck
 
 ```
 ### 其他命令
