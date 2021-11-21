@@ -20,11 +20,11 @@ cp /tmp/ioncube/ioncube_loader_lin_7.4.so     /usr/lib64/php/modules/    ###这�
 php.ini  添加   zend_extension = /usr/lib64/php/modules/ioncube_loader_lin_7.4.so    ###这里主要写你自己的系统的 path
 
 ````
-
-
-```
 ### 安装
+
 ```
+
+
 通过SSH登录到服务器后访问站点路径如：
 cd /home/xxxx/xxx
 
