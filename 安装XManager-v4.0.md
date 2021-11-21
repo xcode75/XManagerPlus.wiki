@@ -6,7 +6,7 @@
 安装PHP 7.4 
 安装Database(mysql or mariab)
 安装Cron
-
+````
 
 
 ```
