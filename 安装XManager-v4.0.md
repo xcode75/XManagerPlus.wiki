@@ -3,7 +3,7 @@
 安装Ioncube Loader 
 系统CentOS 7x64 / Ubuntu 18.04+
 安装Ngnix 或 Apache
-安装PHP 7.4 || 8.0
+安装PHP 7.4 
 安装Database(mysql or mariab)
 安装Cron
 
