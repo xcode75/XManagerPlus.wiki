@@ -15,9 +15,9 @@
 cd /tmp
 wget http://downloads3.ioncube.com/loader_downloads/ioncube_loaders_lin_x86-64.tar.gz
 tar xfz ioncube_loaders_lin_x86-64.tar.gz
-php -i | grep extension_dir
-cp /tmp/ioncube/ioncube_loader_lin_7.4.so /usr/lib64/php/modules/    ###这里主要写你自己的系统的 path
-zend_extension = /usr/lib64/php/modules/ioncube_loader_lin_7.4.so    ###这里主要写你自己的系统的 path
+php -i | grep extension_dir  #获取php扩展路径   比如 /usr/lib64/php/modules/
+cp /tmp/ioncube/ioncube_loader_lin_7.4.so     /usr/lib64/php/modules/    ###这里主要写你自己的系统的 path
+php.ini  添加   zend_extension = /usr/lib64/php/modules/ioncube_loader_lin_7.4.so    ###这里主要写你自己的系统的 path
 
 ````
 
