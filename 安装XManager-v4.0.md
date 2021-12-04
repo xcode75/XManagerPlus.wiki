@@ -90,6 +90,7 @@ crontab -e ，添加以下四段
 */1 * * * * php /home/xxxx/xxxx/xmanager checkjob
 59 23 * * * php /home/xxxx/xxxx/xmanager dailyjob
 */10 * * * * php /home/xxxx/xxxx/xmanager versioncheck
+59 23 * * * php /home/xxxx/xxxx/xmanager cleanlogs
 
 ```
 ### 其他命令
