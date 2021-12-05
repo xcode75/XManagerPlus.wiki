@@ -1,14 +1,22 @@
+### 一键脚本安装
 ```
-一键脚本安装
 配置文件路径：/etc/Xray 配置文件详见：配置文件说明
 
 bash <(curl -Ls https://raw.githubusercontent.com/xcode75/Xray/master/install.sh)
 ```
 
 
+###  Dorker一键脚本安装
+```
+配置文件路径：/etc/Xray 配置文件详见：配置文件说明
 
-申请acme ssl 证书文件
+bash <(curl -Ls https://raw.githubusercontent.com/xcode75/XManager/dockerfiles/install.sh)
 
+编辑 docker-compose.yml 以满足您的需求
+```
+
+
+### 申请acme ssl 证书文件
 ```
 bash /root/.acme.sh/acme.sh --set-default-ca  --server  letsencrypt --issue -d uk.xxx.com --standalone --force
 
