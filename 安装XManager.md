@@ -95,12 +95,12 @@ TG密钥 BotFather获得密钥(token)
 7.配置定时任务
 aaPanel 面板 > Cron
 
-0 */1 * * * php /home/xxxx/xxxx/xmanager backup
-0 */1 * * * php /home/xxxx/xxxx/xmanager rate
-*/10 * * * * php /home/xxxx/xxxx/xmanager checkjob
-59 23 * * * php /home/xxxx/xxxx/xmanager dailyjob
-*/10 * * * * php /home/xxxx/xxxx/xmanager versioncheck
-59 23 * * * php /home/xxxx/xxxx/xmanager cleanlogs
+0 */1 * * * php /www/wwwroot/你的站点域名/xmanager backup
+0 */1 * * * php /www/wwwroot/你的站点域名/xmanager rate
+*/10 * * * * php /www/wwwroot/你的站点域名/xmanager checkjob
+59 23 * * * php /www/wwwroot/你的站点域名/xmanager dailyjob
+*/10 * * * * php /www/wwwroot/你的站点域名/xmanager versioncheck
+59 23 * * * php /www/wwwroot/你的站点域名/xmanager cleanlogs
 
 ````
 
