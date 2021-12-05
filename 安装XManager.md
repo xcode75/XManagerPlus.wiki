@@ -8,6 +8,7 @@ aaPanel是宝塔(bt.cn)的国际版本
 	
 ☑️ 请务必使用 CentOS 7+ 安装aaPanel，其他系统可能会有未知问题。
 最新脚本可以在aaPanel官网获取
+
 yum install -y wget && wget -O install.sh http://www.aapanel.com/script/install_6.0_en.sh && bash install.sh
 
 安装完成后我们登陆 aaPanel 进行环境的安装。
@@ -44,6 +45,7 @@ chattr -i .user.ini
 rm -rf .htaccess 404.html index.html .user.ini
 
 执行命令从 Github 克隆到当前目录。
+
 git clone https://github.com/xcode75/XManager.git tmp -b v4 && mv tmp/.git . && rm -rf tmp && git reset --hard
 
 composer安装
