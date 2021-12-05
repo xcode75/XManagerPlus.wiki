@@ -7,4 +7,8 @@ cd /home/xxxx/xxx
 升级命令
 php xmanager update
 
+或
+
+php xmanager update v4.26
+
 ```
