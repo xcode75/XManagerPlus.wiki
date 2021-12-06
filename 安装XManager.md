@@ -36,6 +36,8 @@ aaPanel 面板 > Website > Add site。
 在 Database 选择MySQL
 在 PHP Verison 选择PHP-7.4
 
+重启一下 PHP
+
 通过SSH登录到服务器后访问站点路径如：/www/wwwroot/你的站点域名。
 
 以下命令都需要在站点目录进行执行。
