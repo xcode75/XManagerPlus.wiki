@@ -54,8 +54,8 @@ php composer.phar install
 cd /www/wwwroot/你的站点域名/storage/geodata
 unzip ip2locips.zip
 
-将网站目录下的 smarty_internal_resource_file.php 文件复制到 /vendor/smarty/smarty/libs/sysplugins 目录下
-cp smarty_internal_resource_file.php /home/xxxx/xxx/vendor/smarty/smarty/libs/sysplugins/
+将网站目录下的 /www/wwwroot/你的站点域名/smarty_internal_resource_file.php 文件复制到 /www/wwwroot/你的站点域名/vendor/smarty/smarty/libs/sysplugins 目录下
+cp /www/wwwroot/你的站点域名/smarty_internal_resource_file.php  /www/wwwroot/你的站点域名/vendor/smarty/smarty/libs/sysplugins/
 
 设置网站目录权限为 777 
 chmod -R 777 /www/wwwroot/你的站点域名
