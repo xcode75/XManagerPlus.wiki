@@ -60,7 +60,7 @@ cp smarty_internal_resource_file.php /home/xxxx/xxx/vendor/smarty/smarty/libs/sy
 设置网站目录权限为 777 
 chmod -R 777 /www/wwwroot/你的站点域名
 
-编辑配置 /www/wwwroot/你的站点域名/config/config.php，填入数据库信息(你要开XManager的备份必须用root)。
+编辑配置 /www/wwwroot/你的站点域名/config/config.php，填入数据库信息(你要开XManager的备份,数据库必须用root和root密码)。
 
 数据库导入/www/wwwroot/你的站点域名/sql/xmanager.sql
 
