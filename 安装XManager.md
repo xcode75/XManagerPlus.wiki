@@ -30,8 +30,6 @@ aaPanel 面板 > App Store > 找到PHP 7.3点击Setting > Disabled functions 将
 4.添加站点
 aaPanel 面板 > Website > Add site。
 
-aaPanel 面板 > Website > Add site。
-
 在 Domain 填入你指向服务器的域名
 在 Database 选择MySQL
 在 PHP Verison 选择PHP-7.4
