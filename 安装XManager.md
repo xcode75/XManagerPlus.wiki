@@ -62,7 +62,7 @@ chmod -R 777 /www/wwwroot/你的站点域名
 
 编辑配置 /www/wwwroot/你的站点域名/config/config.php，填入数据库信息(你要开XManager的备份,数据库必须用root和root密码)。
 
-数据库导入/www/wwwroot/你的站点域名/sql/xmanager.sql
+数据库导入/www/wwwroot/你的站点域名/sql/xmanager.sql  必须用phpmyadmin,别用aapanal导入sql
 
 6.配置站点目录及伪静态
 添加完成后编辑添加的站点 > Site directory > Running directory 选择 /public 保存。
