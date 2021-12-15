@@ -41,11 +41,10 @@ ConnetionConfig:
   DownlinkOnly: 0 # Time limit when the connection is closed after the uplink is closed, Second
   BufferSize: 64 # The internal cache size of each connection, kB 
 Nodes:
-
   -
     ApiConfig:
       ApiHost: "https://www.xx.com"
-      ApiKey: "123"
+      ApiKey: "xxx"
       NodeID: 2 
       Timeout: 30  
       SpeedLimit: 0 # Local settings will replace remote settings, 0 means disable
@@ -68,40 +67,14 @@ Nodes:
           Dest: 80 # Required, Destination of fallback, check https://xtls.github.io/config/fallback/ for details.
           ProxyProtocolVer: 0 # Send PROXY protocol version, 0 for dsable
       CertConfig:
-        CertMode: file # Option about how to get certificate: none, file, http, dns. Choose "none" will forcedly disable the tls config.
+        CertMode: http # none, file, http, dns
         CertDomain: "uk1.xx.com" # Domain to cert
         CertFile: /etc/Xray/uk1.xx.com.crt
         KeyFile: /etc/Xray/uk1.xx.com.key
-
-  -
-    ApiConfig:
-      ApiHost: "https://www.xx.com"
-      ApiKey: "123"
-      NodeID: 2 
-      Timeout: 30  
-      SpeedLimit: 0 # Local settings will replace remote settings, 0 means disable
-      DeviceLimit: 0 # Local settings will replace remote settings, 0 means disable
-      RuleListPath: #/etc/Xray/rulelist #Path to local rulelist file
-    ControllerConfig:
-      ListenIP: 0.0.0.0 # IP address you want to listen
-      SendIP: 0.0.0.0 # IP address you want to send pacakage
-      UpdatePeriodic: 60 # Time to update the nodeinfo, how many sec.
-      EnableDNS: true # Use custom DNS config, Please ensure that you set the dns.json well
-      DisableUploadTraffic: false      
-      DisableGetRule: false      
-      DNSType: AsIs # AsIs, UseIP, UseIPv4, UseIPv6, DNS strategy
-      EnableProxyProtocol: false # Only works for WebSocket and TCP
-      EnableFallback: false # Only support for Trojan and Vless
-      FallBackConfigs:  # Support multiple fallbacks
-        -
-          SNI: # TLS SNI(Server Name Indication), Empty for any
-          Path: # HTTP PATH, Empty for any
-          Dest: 80 # Required, Destination of fallback, check https://xtls.github.io/config/fallback/ for details.
-          ProxyProtocolVer: 0 # Send PROXY protocol version, 0 for dsable
-      CertConfig:
-        CertMode: file # Option about how to get certificate: none, file, http, dns. Choose "none" will forcedly disable the tls config.
-        CertDomain: "uk1.xx.com" # Domain to cert
-        CertFile: /etc/Xray/uk1.xx.com.crt
-        KeyFile: /etc/Xray/uk1.xx.com.key
+        Email: xxx@gmail.com
+        Provider: cloudflare                 # https://go-acme.github.io/lego/dns/
+        DNSEnv: 
+          CLOUDFLARE_EMAIL: 
+          CLOUDFLARE_API_KEY:
 
 ```
