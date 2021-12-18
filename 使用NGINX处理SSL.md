@@ -45,6 +45,13 @@ Ubuntu/Debian:
 ### Vmess / Vless WS+NGINX+TLS+CDN
 ```
 server {
+    listen 80;
+    listen [::]:80;
+    server_name  us.xx.com;  # (XManager)节点地址,必须域名
+    return 301 https://$server_name\$request_uri;
+}
+
+server {
         listen       443 ssl http2; #NGINX (XManager)监听端口443
         listen       [::]:443 ssl http2; #NGINX (XManager)监听端口443
         server_name  us.xx.com;  # (XManager)节点地址,必须域名
@@ -79,6 +86,13 @@ server {
 
 ### Vmess/Vless GRPC+NGINX+TLS+CDN
 ```
+server {
+    listen 80;
+    listen [::]:80;
+    server_name  us.xx.com;  # (XManager)节点地址,必须域名
+    return 301 https://$server_name\$request_uri;
+}
+
  server {
         listen       443 ssl http2;  #NGINX (XManager)监听端口443
         listen       [::]:443 ssl http2; #NGINX (XManager)监听端口443
