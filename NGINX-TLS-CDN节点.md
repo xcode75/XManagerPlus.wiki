@@ -1,4 +1,4 @@
-## Nginx安装
+### Nginx安装
 ```
 
 
@@ -14,7 +14,7 @@ Ubuntu/Debian:
 
 ```
 
-## Vmess Vless WS NGINX TLS CDN
+### Vmess / Vless WS NGINX TLS CDN
 ```
 server {
         listen       443 ssl http2; #NGINX (XManager)监听端口443
