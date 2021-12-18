@@ -6,6 +6,8 @@ CentOS：
 ----------------------
  yum update
  yum install -y nginx
+ yum install nginx-mod-stream
+
 
 Ubuntu/Debian:
 ---------------------
