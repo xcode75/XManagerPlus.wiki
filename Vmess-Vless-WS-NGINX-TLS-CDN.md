@@ -3,17 +3,19 @@
 ## Nginx安装
 
 CentOS：
+----------------------
  yum update
  yum install -y nginx
 
 Ubuntu/Debian:
+---------------------
  apt update
  apt install nginx
-```
 
 ```
 
-    server {
+```
+server {
         listen       443 ssl http2; #NGINX (XManager)监听端口443
         listen       [::]:443 ssl http2; #NGINX (XManager)监听端口443
         server_name  us.xx.com;  # (XManager)节点地址,必须域名
@@ -42,5 +44,6 @@ Ubuntu/Debian:
       		proxy_set_header X-Real-IP $remote_addr;
       		proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         }			
-    }
+}
+
 ```
