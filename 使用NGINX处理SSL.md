@@ -48,7 +48,7 @@ server {
     listen 80;
     listen [::]:80;
     server_name  us.xx.com;  # (XManager)节点地址,必须域名
-    return 301 https://$server_name\$request_uri;
+    return 301 https://$server_name$request_uri;
 }
 
 server {
@@ -90,7 +90,7 @@ server {
     listen 80;
     listen [::]:80;
     server_name  us.xx.com;  # (XManager)节点地址,必须域名
-    return 301 https://$server_name\$request_uri;
+    return 301 https://$server_name$request_uri;
 }
 
  server {
