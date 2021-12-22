@@ -69,9 +69,9 @@ chmod -R 777 /www/wwwroot/你的站点域名
 
 添加完成后编辑添加的站点 > URL rewrite 填入伪静态信息。
 
-location / {
-    try_files $uri $uri/ /index.php$is_args$args;
-}
+ location / {
+       try_files $uri /index.php$is_args$args;
+ }
 
 重启一下 nginx
 service nginx restart
