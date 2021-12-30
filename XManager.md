@@ -7,4 +7,3 @@ Welcome to the XManager wiki!
 5. 使用NGINX处理SSL
 6. 中转节点
 7. 节点订阅
-0. 安装XManager v5
