@@ -6,4 +6,3 @@ Welcome to the XManager wiki!
 4. 安装后端Xray (定制XrayR)
 5. 使用NGINX处理SSL
 6. 中转节点
-7. 节点订阅
