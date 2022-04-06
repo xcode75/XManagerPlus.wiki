@@ -1,4 +1,4 @@
-## docker-compose.yml (Xray + Websocket) 
+## docker-compose.yml (Xray + Caddy) 
 ```
 version: "3" 
 services:
