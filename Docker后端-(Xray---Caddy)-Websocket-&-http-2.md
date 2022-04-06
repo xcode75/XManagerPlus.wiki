@@ -29,7 +29,7 @@ services:
     network_mode: host
 ```
 
-## Caddyfile (Xray + Websocket) 
+## Caddyfile (Websocket) 
 ```
 {
   email {$CERT_EMAIL}
@@ -61,7 +61,7 @@ services:
 
 
 
-## Caddyfile (Xray + http/2) 
+## Caddyfile (http/2) 
 ```
 {
   email {$CERT_EMAIL}
