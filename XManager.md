@@ -1,9 +1,9 @@
 Welcome to the XManager wiki!
 
-0. 申请acme ssl 证书文件
+
 1. 安装XManager
 2. 升级Xmanager
-3. 授权XManager
+3. 申请acme ssl 证书文件
 4. 安装后端Xray (定制XrayR)
 5. 使用NGINX处理SSL
 6. 中转节点
