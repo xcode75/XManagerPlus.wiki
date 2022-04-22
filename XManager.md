@@ -9,4 +9,3 @@ Welcome to the XManager wiki!
 6. 中转节点
 7. Docker后端 (Xray)
 8. Docker后端 (Xray Caddy) Websocket & http2
-9. Docker后端 (Xray Nginx letsencrypt) Websocket & GRPC
