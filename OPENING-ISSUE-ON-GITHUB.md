@@ -3,7 +3,7 @@
 Important Notice: 
 > Do not open multiple issues at a time, else I will just ignore you. You can add new issue to already opened issue if not closed. Will pay attention to paying users first.
 
-> Do not send a screenshotof any file to me on telegram unless i ask for it else i will not reply.
+> Do not send a screenshot or any file to me on telegram unless i ask for it else i will not reply.
 
 ### Version of XMPlus frontend
 ----------------------
