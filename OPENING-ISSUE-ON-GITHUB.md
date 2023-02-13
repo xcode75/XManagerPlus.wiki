@@ -16,10 +16,10 @@ Important Notice:
 ### If frontend issue
 ---------------------
 1. Enable debug in config.php
-2. Take a screenshot of error and upload to github issue
+2. Describe issue and take a screenshot of error, upload to github 
 3. Send issue link to me on telegram
 
 ### If backend issue
 ---------------------
-1. Take a screenshot of error and upload to github issue
+1. Describe issue and take a screenshot of error, upload to github
 2. Send issue link to me on telegram
