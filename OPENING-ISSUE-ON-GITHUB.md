@@ -9,6 +9,10 @@ Important Notice:
 ----------------------
 > `v20230211`
 
+### Version of PHP
+----------------------
+> `PHP7.4`
+
 ### Version of XMPlus/XrayR backend
 ----------------------
 > `v2.1.0`
