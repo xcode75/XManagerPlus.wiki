@@ -1,5 +1,7 @@
 ### ISSUE TEMPLATE
 
+## Use only english else i will delete issue.
+
 Important Notice: 
 > Do not open multiple issues at a time, else I will just ignore you. You can add new issue to already opened issue if not closed. Will pay attention to paying users first.
 
